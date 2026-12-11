@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">프로빵구 식빵 심볼 B</title>
+  <desc id="desc">높게 부푼 윗면과 둥글게 연결된 바닥이 있는 식빵 한 조각</desc>
+  <path fill="#FFF0D0" stroke="#BF7030" stroke-width="8" stroke-linejoin="round"
+    d="M39 108C28 108 22 102 22 91V66C22 62 21 60 18 57C13 52 11 46 12 39C14 24 32 13 64 13S114 24 116 39C117 46 115 52 110 57C107 60 106 62 106 66V91C106 102 100 108 89 108Z"/>
+</svg>

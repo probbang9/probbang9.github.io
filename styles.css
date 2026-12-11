@@ -27,7 +27,7 @@ img { display: block; max-width: 100%; height: auto; }
 .top-inner, .footer-inner, .contact { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px 24px; }
 .top-inner { padding-block: 14px; }
 .brand { display: inline-flex; align-items: center; gap: 9px; color: var(--ink); font-weight: 800; text-decoration: none; }
-.brand-mark { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 10px; background: var(--ink); color: #fff; }
+.brand-symbol { width: 36px; height: 36px; flex: none; }
 nav { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; }
 nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--muted); text-decoration: none; font-size: .9rem; }
 nav a:hover { text-decoration: underline; }
