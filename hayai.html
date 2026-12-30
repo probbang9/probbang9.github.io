@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="프로빵구의 Android 만화 번역 편집 및 일본어 학습 앱 MangaEditor">
+  <title>Hayai 모델 다운로드 및 설치 | MangaEditor</title>
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="assets/probbang9-bread.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="top" id="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="index.html" aria-label="프로빵구 MangaEditor 홈"><img class="brand-symbol" src="assets/probbang9-bread.svg" alt="" width="36" height="36"> 프로빵구</a>
+    <nav aria-label="주 메뉴"><a href="index.html#screens">앱 화면</a><a href="guide.html">사용 가이드</a><a href="support.html">문의</a></nav>
+  </div>
+</header>
+<main id="main" class="wrap document"><a href="index.html">홈</a><h1>Hayai 모델 다운로드 및 설치</h1>
+<p>기본 일본어 문자 인식은 바로 사용할 수 있습니다. Hayai는 선택한 말풍선의 인식 후보를 비교하는 옵션입니다.</p>
+<h2>처음 설치 · INT4 네 파일</h2>
+<p>아래 공식 배포 파일을 같은 다운로드 폴더에 저장합니다. 총 약 176MB입니다. 앱이 파일 이름과 SHA-256을 확인하므로 다운로드 후 이름을 그대로 둡니다.</p>
+<ul>
+<li><a href="https://huggingface.co/JustANormalTinkerer/hayai-ocr-v2.7-supernova-onnx/resolve/22f62c732573c18a5d8cc4c19fd6caab8e93178b/hayai_prefill_int4.onnx?download=true">hayai_prefill_int4.onnx</a> · 112,231,104바이트</li>
+<li><a href="https://huggingface.co/JustANormalTinkerer/hayai-ocr-v2.7-supernova-onnx/resolve/22f62c732573c18a5d8cc4c19fd6caab8e93178b/hayai_decode_int4.onnx?download=true">hayai_decode_int4.onnx</a> · 62,101,526바이트</li>
+<li><a href="https://huggingface.co/JustANormalTinkerer/hayai-ocr-v2.7-supernova-onnx/resolve/22f62c732573c18a5d8cc4c19fd6caab8e93178b/pos_embedding.npy?download=true">pos_embedding.npy</a> · 786,560바이트</li>
+<li><a href="https://huggingface.co/JustANormalTinkerer/hayai-ocr-v2.7-supernova-onnx/resolve/22f62c732573c18a5d8cc4c19fd6caab8e93178b/tokenizer.json?download=true">tokenizer.json</a> · 1,247,253바이트</li></ul>
+<ol><li>말풍선을 고르고 <strong>Hayai 원문 후보 비교</strong>를 누릅니다. 편집 화면에서는 <strong>원문 → 세부 옵션</strong>에서 엽니다.</li>
+<li><strong>모델 파일 선택</strong>으로 네 파일을 한 번에 선택합니다. Android 파일 선택기에서 한 파일을 길게 누른 뒤 나머지를 선택합니다.</li>
+<li>설치 후에는 인터넷 없이 인식할 수 있습니다. <strong>원문 수정 → 다른 인식 결과</strong>에서 후보를 검토하고 <strong>원문·번역 저장</strong>을 누릅니다.</li></ol>
+<h2>선택 · INT8 비교 추가</h2>
+<p>INT4 설치 후 아래 두 파일을 내려받아 <strong>모델 추가·교체</strong>에서 함께 선택합니다. 약 268MB가 추가됩니다. 처음부터 여섯 파일을 한꺼번에 가져올 수도 있습니다.</p>
+<ul>
+<li><a href="https://huggingface.co/JustANormalTinkerer/hayai-ocr-v2.7-supernova-onnx/resolve/22f62c732573c18a5d8cc4c19fd6caab8e93178b/hayai_prefill_int8.onnx?download=true">hayai_prefill_int8.onnx</a> · 179,811,173바이트</li>
+<li><a href="https://huggingface.co/JustANormalTinkerer/hayai-ocr-v2.7-supernova-onnx/resolve/22f62c732573c18a5d8cc4c19fd6caab8e93178b/hayai_decode_int8.onnx?download=true">hayai_decode_int8.onnx</a> · 87,780,429바이트</li></ul>
+<p>설치 중에는 기존 설치본과 새 파일을 보관할 여유 공간이 필요합니다. 파일 검사가 실패하거나 취소하면 기존 모델을 유지합니다. 파일명과 다운로드가 끝났는지 확인하고, 필요할 때는 기본 ML Kit 인식을 사용하세요.</p>
+<p><a href="https://huggingface.co/JustANormalTinkerer/hayai-ocr-v2.7-supernova-onnx/tree/22f62c732573c18a5d8cc4c19fd6caab8e93178b">고정 리비전과 원본 배포</a> · <a href="licenses.html">라이선스 및 파일 검증 명세</a> · <a href="privacy.html">개인정보처리방침</a></p>
+</main>
+
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="index.html">프로빵구 <span class="footer-product">MangaEditor</span></a><nav aria-label="사이트 안내">
+<a href="guide.html">사용 가이드</a>
+<a href="hayai.html">Hayai 설정</a>
+<a href="privacy.html">개인정보처리방침</a>
+<a href="licenses.html">라이선스</a>
+<a href="dictionary.html">사전 자료</a>
+<a href="support.html">문의</a>
+</nav></div></footer>
+</body>
+</html>
